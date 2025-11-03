@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides timezone-aware date and time operations. This server addresses the common issue where AI assistants provide incorrect date information due to timezone confusion.
 
+<a href="https://glama.ai/mcp/servers/@davidan90/time-node-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@davidan90/time-node-mcp/badge" alt="Node Time MCP server" />
+</a>
+
 ## Features
 
 - **Accurate timezone handling** - Get current time in any IANA timezone
