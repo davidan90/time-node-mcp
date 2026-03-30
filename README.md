@@ -11,6 +11,10 @@ A Model Context Protocol (MCP) server that provides timezone-aware date and time
 - **DST awareness** - Correctly handles Daylight Saving Time transitions
 - **Date utilities** - Get current date with day-of-week information
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/davidan90-time-node-mcp).
+
 ## Installation
 
 ### Prerequisites
